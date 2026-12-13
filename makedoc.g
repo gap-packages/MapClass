@@ -6,8 +6,11 @@ if fail = LoadPackage("AutoDoc", "2022.07.10") then
 fi;
 
 AutoDoc(rec(
-    autodoc := true,
+    scaffold := rec(
+        TitlePage := false,
+        includes := [ "intro.xml" ],
+        appendix := [ "appendix.xml" ],
+        bib := "bib",
+    ),
     extract_examples := true,
-    gapdoc := rec( main := "mapclass.xml", ),
-    scaffold := rec( MainPage := false, TitlePage := false ),
 ));

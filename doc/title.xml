@@ -1,0 +1,22 @@
+<TitlePage>
+        <Title>&MapClass;</Title>
+        <Version>Version &VERSION;</Version>
+        <Author> Adam James
+        </Author>
+        <Author> Kay Magaard
+        </Author>
+        <Author> Sergey Shpectorov
+            <Email>s.shpectorov@bham.ac.uk</Email>
+        </Author>
+        <Author> Helmut Völklein
+        </Author>
+        <Date>&RELEASEDATE;</Date>
+        <Copyright> &copyright; 2004-2018 by Adam James, Kay Magaard 
+          Sergey Shpectorov, and Helmut Völklein <P/>
+          MapClass is free software you can redistribute it and/or modify it
+          under the terms of the GNU General Public License as published by the
+          Free Software Foundation; either version 2 of the License, or (at your
+          option) any later version. For details, see the file 'GPL' in the
+          'etc' directory of the GAP distribution or see the FSF's own
+          site.</Copyright>
+    </TitlePage>
