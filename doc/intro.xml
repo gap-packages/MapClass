@@ -95,8 +95,8 @@
                 This function calculates the orbits for the given group, genus
                 and tuple, with the <M>r</M> branch points partitioned as in 
                 <A>partition</A>. It uses the given <A>constant</A> to determine how
-                many of the tuples it want to account for before exiting.
-                 This function also make use of GAP's
+                many of the tuples it wants to account for before exiting.
+                 This function also makes use of GAP's
                  <Keyword>OptionsStack</Keyword> if one desires to alter how the
                  algorithm runs. The following options and their defaults are
                  given below.
@@ -149,7 +149,7 @@
                         subgroup can be.
                     </Item>
                     <Item><Code>InitialWeight</Code> : The weight that a new
-                        subgroup receives when added to to the list of small
+                        subgroup receives when added to the list of small
                         subgroups.
                     </Item>
                     <Item><Code>BumpUp</Code> : The amount we increase the
@@ -187,7 +187,7 @@
                     the case of an Error.
                 </Item>
                 <Item>
-                    <Code>"single-line"</Code> - the routine output to a single
+                    <Code>"single-line"</Code> - the routine outputs to a single
                     line. An intermediate output style for those who
                     want some output but do not want to see all
                     diagnostic output.
@@ -248,9 +248,9 @@
         <ManSection>
             <Func Name="MinimizeTuple" Arg="tuple, minimizationTree, minimumSet,
                 numberOfGenerators"/>
-            <Returns> the minimal tuple in the same orbit of
+            <Returns> the minimal tuple in the same orbit as
                 <A>tuple</A>.</Returns>
-            <Description> Take the minimisation data provided by <Ref
+            <Description> Takes the minimisation data provided by <Ref
                     Filt="PrepareMinTree" /> and minimizes the given
                 <A>tuple</A>.
             </Description>
@@ -306,7 +306,7 @@
               The function returns a partition of <Math>{1,\ldots, r}</Math>
               such that <M>i</M> and <M>j</M> lie in the same block if and only
               if the elements <Code>tuple[i]</Code> and <Code>tuple[j]</Code>
-              are member of the same conjugacy class. The program currently
+              are members of the same conjugacy class. The program currently
               requires that the elements of the tuple be ordered such that if
               <Code>tuple[i]</Code> and <Code>tuple[j]</Code> are in the same
               conjugacy class with <M>i \le j</M> then so is<Code>tuple[k]</Code>
@@ -341,7 +341,7 @@
         which we aim to document.
         <Subsection Label="orbitrecord"><Heading>The Orbit Record</Heading>
             Many of the functions return or expect an orbit "object". This
-            object is in fact record with the following values:
+            object is in fact a record with the following values:
             <List>
                 <Item>
                     <Code>PrincipalFiniteGroup </Code>- the finite group
@@ -405,7 +405,7 @@
         </Subsection>
     </Section>
     <Section><Heading>A Sample Session</Heading>
-        We demonstate how one might use the package.
+        We demonstrate how one might use the package.
     <Log><![CDATA[
 gap> group:=AlternatingGroup(5);
 Alt( [ 1 .. 5 ] )
@@ -584,7 +584,7 @@ gap> Length(orb2.TupleTable);
         also determined by <M>f</M> -- the collection of conjugacy classes is
         sometimes called the <E> ramification type</E> of <M>f</M>.
         On the other hand for every genus <M> g</M> generating system, <M>t =
-            (\tau_1, \ldots, \tau_n)</M> for <M>G</M> there is Riemann surface
+            (\tau_1, \ldots, \tau_n)</M> for <M>G</M> there is a Riemann surface
         of genus <M>g</M> and a meromorphic function with associated generating
         system <M>t</M> -- this result is known as <E> Riemann's Existence
             Theorem</E>.<P />
