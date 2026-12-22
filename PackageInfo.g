@@ -60,7 +60,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "S.Shpectorov@bham.ac.uk",
-    WWWHome       := "https://web.mat.bham.ac.uk/S.Shpectorov/index.html",
+    WWWHome       := "https://www.birmingham.ac.uk/staff/profiles/maths/shpectorov-sergey",
     PostalAddress := Concatenation( [
                        "School of Mathematics\n",
                        "University of Birmingham\n",
